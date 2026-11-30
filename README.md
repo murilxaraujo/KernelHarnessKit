@@ -1,5 +1,14 @@
 # KernelHarnessKit
 
+## Deprecated
+
+This project has been archived for one simple reason: I've built something else!
+But it was not a lost cause... The harnesses I've built with this Package has helped me build it's successor. The architectural shift is so great that It was worthy of a Project of it's own, and not a 2.0 of something. There's just one catch... While prioritizing speed during exploration I've made it too tightly coupled around my systems and use-cases, that's kinda why I've not published it yet. I'm taking some time abstracting the integrations into developer friendly APIs and a set a pre-made composable configuration blocks. I really hope my good fanbase (The 5 people who've starred this project `log.debug("All I do is for you!")`) likes what's coming next.
+
+ETA? IDK lol I do it on my free time.
+
+See you soon!
+
 **Swift infrastructure for custom AI agent harnesses.**
 
 Foundation Models sessions and tools · Multi-agent coordination · Deterministic workflow engine ·
